@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MetinlerTablo_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 72d7a3c59505f5f43bd7df06d7d14737, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 105927606272
+    m_Localized: The domestic cat is a small, usually furry, domesticated, carnivorous
+      mammal. Those generally kept as pets are called house cats, or simply cats
+      if there is no need to distinguish them from other felines and small cats.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 124583870464
+    m_Localized: Dogs are carnivorous mammals belonging to the canid family, with
+      over 400 different breeds varying in appearance and size. A subspecies of wolf,
+      dogs are also closely related to foxes and jackals.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 542437212160
+    m_Localized: Cat
+    m_Metadata:
+      m_Items: []
+  - m_Id: 587861524480
+    m_Localized: Dog
+    m_Metadata:
+      m_Items: []
+  - m_Id: 645675810816
+    m_Localized: Let's get to know the animals!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8296111472640
+    m_Localized: Choose an animal.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

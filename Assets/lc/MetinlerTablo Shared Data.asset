@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: MetinlerTablo Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: MetinlerTablo
+  m_TableCollectionNameGuidString: 72d7a3c59505f5f43bd7df06d7d14737
+  m_Entries:
+  - m_Id: 105927606272
+    m_Key: Kedi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 124583870464
+    m_Key: Kopek
+    m_Metadata:
+      m_Items: []
+  - m_Id: 542437212160
+    m_Key: Ke
+    m_Metadata:
+      m_Items: []
+  - m_Id: 587861524480
+    m_Key: Ko
+    m_Metadata:
+      m_Items: []
+  - m_Id: 645675810816
+    m_Key: Title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8296111472640
+    m_Key: Secim
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 8142908746498572515
+  references:
+    version: 2
+    RefIds:
+    - rid: 8142908746498572515
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1779026342029

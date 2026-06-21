@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: MetinlerTablo_tr-TR
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: tr-TR
+  m_SharedData: {fileID: 11400000, guid: 72d7a3c59505f5f43bd7df06d7d14737, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 105927606272
+    m_Localized: "Evcil kedi, k\xFC\xE7\xFCk, genelde k\u0131ll\u0131, evcille\u015Ftirilmi\u015F,
+      etobur memeli. Genelde ev hayvan\u0131 olarak beslenenlere ev kedisi, ya da
+      di\u011Fer kedigillerden ve k\xFC\xE7\xFCk kedilerden ay\u0131rmak gerekmiyorsa
+      k\u0131saca kedi denir."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 124583870464
+    m_Localized: "K\xF6pek; k\xF6pekgiller familyas\u0131na ait, g\xF6r\xFCn\xFC\u015F
+      ve b\xFCy\xFCkl\xFCkleri farkl\u0131 400'den fazla \u0131rk\u0131 olan, et\xE7il
+      bir memelidir. Bozkurdun alt t\xFCrlerinden biri olan k\xF6pek, tilki ve \xE7akallarla
+      da yak\u0131n akrabalard\u0131r."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 542437212160
+    m_Localized: Kedi
+    m_Metadata:
+      m_Items: []
+  - m_Id: 587861524480
+    m_Localized: "K\xF6pek"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 645675810816
+    m_Localized: "Hayvanlar\u0131 Tan\u0131yal\u0131m!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8296111472640
+    m_Localized: "Bir hayvan se\xE7iniz."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
